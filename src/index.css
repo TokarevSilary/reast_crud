@@ -1,0 +1,105 @@
+.crud-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notes-list {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+.message {
+  position: relative;
+  width: 250px;
+  min-height: 150px;
+  border: 1px solid black;
+  padding: 20px;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.message p {
+  text-align: center;
+  line-height: 1.5;
+}
+
+.close-btn {
+  position: absolute;
+  top: -22px;
+  right: -22px;
+
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #555;
+  background: white;
+
+  color: red;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+
+.notes-form {
+  display: flex;
+  align-items: end;
+  width: 400px;
+  height: 150px;
+  border: 1px solid black;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.notes-form textarea {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+}
+
+.notes-form button {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #000;
+  background: white;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.crud-body {
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 30px;
+}
+
+.crud-header button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #000;
+  background: white;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 25px;
+  color: green;
+}
+
+
+@media (max-width: 900px) {
+  .notes-form {
+  width: 100%;
+}
+  /* .crud-body {
+    align-items: space-between;
+    justify-content: space-between;
+} */
+}
